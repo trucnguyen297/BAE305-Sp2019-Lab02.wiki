@@ -71,7 +71,7 @@ Now that the chassis is assembled, set the wiring components from the informatio
 4. Place the TB6612 h-bridge on the mini breadboard. 
 5. Install the Arduino on the chassis. 
 6. Connect the components via this wiring chart:
-
+![](file:///C:/Users/Kayla/Desktop/BAE%20305%20Wiring%20Chart.png)
 7. Place the barrel jack cable into the V_IN connector. 
 8. Make sure that there is power running from your source to you components, if not, run a hot and a ground wire from the source to the components. 
 9. You are now complete with the physical build, you can now download you code to test. 
