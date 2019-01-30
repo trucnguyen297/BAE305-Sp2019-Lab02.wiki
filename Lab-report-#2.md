@@ -5,17 +5,17 @@
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
-2 x Wheel - 65 mm Rubber Tire
-1 x Shadow Chassis
-2 x Hobby Gearmotor - 140 RPM
-1 x Breadboard - Mini Modular (Blue)
-1 x Breadboard - Self-Adhesive (White)
-1 x Breadboard Power Supply Stick - 5V/3.3V
-1 x Motor Driver - Dual TB6612FNG (with headers)
-2 x RedBot Sensor - Line Follower
-1 x RedBoard Programmed with Arduino
-1 x Jumper Wire Pack 
-1 x Vastar Full Set 60 W 110V Soldering Iron Kit
+*2 x Wheel - 65 mm Rubber Tire
+*1 x Shadow Chassis
+*2 x Hobby Gearmotor - 140 RPM
+*1 x Breadboard - Mini Modular (Blue)
+*1 x Breadboard - Self-Adhesive (White)
+*1 x Breadboard Power Supply Stick - 5V/3.3V
+*1 x Motor Driver - Dual TB6612FNG (with headers)
+*2 x RedBot Sensor - Line Follower
+*1 x RedBoard Programmed with Arduino
+*1 x Jumper Wire Pack 
+*1 x Vastar Full Set 60 W 110V Soldering Iron Kit
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
