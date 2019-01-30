@@ -52,8 +52,16 @@ After completion of the motor, wheel, and line follower assembly, the battery pa
 2. Insert the 4 AA batteries into the battery holder via the directions on this inside of the battery holder. 
 3. Place the battery holder on top of the bottom plate of the chassis.
 4. Place the battery pack clip on top of the battery holder. Make sure that the battery pack clip snaps into the slots of the board and that the barrel jack cable comes out of the left side of the robot. 
+5. The battery pack is now complete. 
 
 After installing the battery pack, the chassis must be assembled. 
+1. Gather 4 side struts, 1 nub caster, and the top chassis plate. 
+2. Snap the nub caster into the bottom of the bottom chassis plate. Make sure that it is placed on the opposite side of the motors. 
+3. On all four corners, there are diagonal slots that the side struts must be placed into. Make sure that they are secure and snap into the bottom chassis board. 
+4. Grab the top chassis, place on top of the assembly, and pull the wires through the top chassis in this order. 
+* Through the left oval, pull through the left bumper sensor, left line follower, (red and black) left motor wires, and the left wheel encoder. 
+* Through the right oval, pull through the right bumper sensor, right line follower, (red and black) right motor wires, and the right wheel encoder. 
+5. Snap the top chassis onto the current assembly by snapping the chassis onto the side struts but make sure that the holes on the chassis boards line up.
 
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
