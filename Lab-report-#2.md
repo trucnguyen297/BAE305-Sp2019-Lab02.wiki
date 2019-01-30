@@ -31,7 +31,14 @@ To start off, the motors and the wheels must be assembled. To do so, follow the 
 8. Attach a front motor mount to the rear side of the motor mount and rear mount pair.
 9. It will be attached once you hear a click and the yellow eyelet will be protruding out of the front motor mount. Make sure that the two flat sides are facing the same direction. 
 10. Repeat steps 7-9 for the other front motor mount and the rear motor mount and motor pair. 
-11. Retrieve the chassis and the two assembled 
+11. Retrieve the chassis and the two assembled motor and mount pairs. 
+12. Place one motor and mount pair onto the chassis board. Make sure that the round sides of the mounts are pointed inwards and that the end with the wheel shaft is pointed towards the front. The front of the chassis is the side with the square closest to the end.
+13. Repeat step 11 and 12 for the other motor and mount pair. 
+14. Retrieve the now assembled chassis and the two wheels. 
+15. Take one wheel and slide it onto one of the motor's wheel shaft. 
+16. Repeat step 15 for the other wheel. 
+17. Complete. The motors and wheels are now assembled!
+
 
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
