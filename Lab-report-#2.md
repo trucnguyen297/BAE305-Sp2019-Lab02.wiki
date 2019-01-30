@@ -62,6 +62,18 @@ After installing the battery pack, the chassis must be assembled.
 * Through the left oval, pull through the left bumper sensor, left line follower, (red and black) left motor wires, and the left wheel encoder. 
 * Through the right oval, pull through the right bumper sensor, right line follower, (red and black) right motor wires, and the right wheel encoder. 
 5. Snap the top chassis onto the current assembly by snapping the chassis onto the side struts but make sure that the holes on the chassis boards line up.
+6. You are now complete with the chassis assembly. 
+
+Now that the chassis is assembled, set the wiring components from the information that follows.
+1. Gather the
+2. Remove the sticky paper from the breadboard and place on the top chassis plate.  
+3. Place the power supply stick on the half bread board. 
+4. Place the TB6612 h-bridge on the mini breadboard. 
+5. Install the Arduino on the chassis. 
+6. Connect the components via this wiring chart:
+
+7. Place the barrel jack cable into the V_IN connector. 
+8. Make sure that there is power running from your source to you components, if not, run a hot and a ground wire from the source to the components. 
 
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
