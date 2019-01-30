@@ -39,6 +39,21 @@ To start off, the motors and the wheels must be assembled. To do so, follow the 
 16. Repeat step 15 for the other wheel. 
 17. Complete. The motors and wheels are now assembled!
 
+After completion of the motor and wheel assembly, the line follower must be built.
+1. Gather 1 line follower mount, 1 line follower mount plate, 2 line follower boards, and 2 3-wire jumper cables.
+2. Place 1 line follower board on each side of the line follower mount by making sure the rectangular pegs are in the circular hole on each of the line follower boards and that the sensors are facing away from the mount. 
+3. Place the line follower mount plate on top of the line follower mount with the sensors. Make sure that the center pegs of the line follower board snap into the line follower mount plate. 
+4. With this assembly, attach one 3-wire jumper cable to each of the line follower boards with following wire setup: Black to Ground, Red to VCC, and White to Out.
+5. Attach this assembly to the bottom chassis plate so that the wires are facing inward and the center pegs of the line follower board snap into the front of the bottom chassis plate. 
+6. You are now complete with the line follower assembly. 
+
+After completion of the motor, wheel, and line follower assembly, the battery pack must be built. 
+1. Gather 1 battery pack clip, 1 battery holder, and 4 AA batteries. 
+2. Insert the 4 AA batteries into the battery holder via the directions on this inside of the battery holder. 
+3. Place the battery holder on top of the bottom plate of the chassis.
+4. Place the battery pack clip on top of the battery holder. Make sure that the battery pack clip snaps into the slots of the board and that the barrel jack cable comes out of the left side of the robot. 
+
+After installing the battery pack, the chassis must be assembled. 
 
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
