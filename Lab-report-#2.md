@@ -65,7 +65,7 @@ After installing the battery pack, the chassis must be assembled.
 6. You are now complete with the chassis assembly. 
 
 Now that the chassis is assembled, set the wiring components from the information that follows.
-1. Gather the
+1. Gather the breadboard, power supply stick, TB6612 h-bridge, mini breadboard, Arduino, and wires. 
 2. Remove the sticky paper from the breadboard and place on the top chassis plate.  
 3. Place the power supply stick on the half bread board. 
 4. Place the TB6612 h-bridge on the mini breadboard. 
@@ -75,12 +75,6 @@ Now that the chassis is assembled, set the wiring components from the informatio
 7. Place the barrel jack cable into the V_IN connector. 
 8. Make sure that there is power running from your source to you components, if not, run a hot and a ground wire from the source to the components. 
 
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
 * Assembled Car
 * Arduino Code 
