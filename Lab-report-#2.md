@@ -5,8 +5,8 @@
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
-*2 x Wheel - 65 mm Rubber Tire
-*1 x Shadow Chassis
+* 2 x Wheel - 65 mm Rubber Tire
+* 1 x Shadow Chassis
 *2 x Hobby Gearmotor - 140 RPM
 *1 x Breadboard - Mini Modular (Blue)
 *1 x Breadboard - Self-Adhesive (White)
