@@ -39,10 +39,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 I am now including an image as an example: 
 ![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-Assembled Car
-Arduino Code 
-Arduino Coding Program 
-Connection Cable for the computer and the Arduino
+* Assembled Car
+* Arduino Code 
+* Arduino Coding Program 
+* Connection Cable for the computer and the Arduino
 # Test Procedures
 After completion of the assembly described above, the assembly was checked and once verified, the Arduino board was programmed. The program that was downloaded to the board via a cable that connected the car and the computer. This program was written to run both of the wheels at the same time in the same direction. Whether or not the wheels would spin and spin in the same direction was the test of the assembly.
 # Test Results
