@@ -74,6 +74,7 @@ Now that the chassis is assembled, set the wiring components from the informatio
 
 7. Place the barrel jack cable into the V_IN connector. 
 8. Make sure that there is power running from your source to you components, if not, run a hot and a ground wire from the source to the components. 
+9. You are now complete with the physical build, you can now download you code to test. 
 
 # Test Equipment
 * Assembled Car
