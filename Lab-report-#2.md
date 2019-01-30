@@ -21,7 +21,7 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 The main goal of this lab is to conduct an assembly and write a procedure for the assembly, specifically the assembly of the car. 
 
 To start off, the motors and the wheels must be assembled. To do so, follow the steps below.
-1. Gather the following: 2 Front Motor Mounts, 2 Rear Motor Mounts, 2 Motors, 2 Wheels, and Chasis. 
+1. Gather the following: 2 Front Motor Mounts, 2 Rear Motor Mounts, 2 Motors, 2 Wheels, and Chassis. 
 2. Gather one motor and one motor mount. 
 3. Take the motor and hold the attached wires against the mid-section of the motor. 
 4. Slide a rear motor mount around the wires and the motor. 
@@ -31,6 +31,7 @@ To start off, the motors and the wheels must be assembled. To do so, follow the 
 8. Attach a front motor mount to the rear side of the motor mount and rear mount pair.
 9. It will be attached once you hear a click and the yellow eyelet will be protruding out of the front motor mount. Make sure that the two flat sides are facing the same direction. 
 10. Repeat steps 7-9 for the other front motor mount and the rear motor mount and motor pair. 
+11. Retrieve the chassis and the two assembled 
 
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 1. This is step 1.
