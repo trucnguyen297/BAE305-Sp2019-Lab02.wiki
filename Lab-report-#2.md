@@ -105,7 +105,7 @@ As described in the section above, the test of the assembly was to see whether o
 Even though building the robot mainly depends on instruction provided by sparkfun.com site, only assembling the motors and wheels are followed. Installing an Arduino and running the robot are followed up the lab note. This is done by placing a mini breadboard on the robot and place the TB6612 h-bridge on the board, then install the Arduino on the chassis, and finish up by wiring.
 After building, we test the robot if the wheels can spin in the same direction by downloading the code in Arduino. However, we failed as the first time testing that the wheels did not spin. This was because we missed wiring a hot and a ground wire from the components to the source. After adding wiring, we succeed getting the wheels spin, and retrieve the expected results.
 # Reference
-https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels
-https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/3-line-follower
-https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis
-https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries
+1. https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels
+2. https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/3-line-follower
+3. https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis
+4. https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries
