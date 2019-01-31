@@ -34,15 +34,17 @@ To start off, the motors and the wheels must be assembled. To do so, follow the 
 8. Attach a front motor mount to the rear side of the motor mount and rear mount pair.
 9. It will be attached once you hear a click and the yellow eyelet will be protruding out of the front motor mount. Make sure that the two flat sides are facing the same direction. 
 10. Repeat steps 7-9 for the other front motor mount and the rear motor mount and motor pair. 
-![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-09.jpg)
-(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels)
 11. Retrieve the chassis and the two assembled motor and mount pairs. 
 12. Place one motor and mount pair onto the chassis board. Make sure that the round sides of the mounts are pointed inwards and that the end with the wheel shaft is pointed towards the front. The front of the chassis is the side with the square closest to the end.
 13. Repeat step 11 and 12 for the other motor and mount pair. 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-09.jpg)
+(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels)
 14. Retrieve the now assembled chassis and the two wheels. 
 15. Take one wheel and slide it onto one of the motor's wheel shaft. 
 16. Repeat step 15 for the other wheel. 
 17. Complete. The motors and wheels are now assembled!
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-08.jpg)
+(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels)
 
 After completion of the motor and wheel assembly, the line follower must be built.
 1. Gather 1 line follower mount, 1 line follower mount plate, 2 line follower boards, and 2 3-wire jumper cables.
@@ -51,12 +53,16 @@ After completion of the motor and wheel assembly, the line follower must be buil
 4. With this assembly, attach one 3-wire jumper cable to each of the line follower boards with following wire setup: Black to Ground, Red to VCC, and White to Out.
 5. Attach this assembly to the bottom chassis plate so that the wires are facing inward and the center pegs of the line follower board snap into the front of the bottom chassis plate. 
 6. You are now complete with the line follower assembly. 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Brian_Revisions-07.jpg)
+(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/3-line-follower)
 
 After completion of the motor, wheel, and line follower assembly, the battery pack must be built. 
 1. Gather 1 battery pack clip, 1 battery holder, and 4 AA batteries. 
 2. Insert the 4 AA batteries into the battery holder via the directions on this inside of the battery holder. 
 3. Place the battery holder on top of the bottom plate of the chassis.
 4. Place the battery pack clip on top of the battery holder. Make sure that the battery pack clip snaps into the slots of the board and that the barrel jack cable comes out of the left side of the robot. 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Reshoot-06.jpg)
+(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries)
 5. The battery pack is now complete. 
 
 After installing the battery pack, the chassis must be assembled. 
@@ -67,6 +73,8 @@ After installing the battery pack, the chassis must be assembled.
 * Through the left oval, pull through the left bumper sensor, left line follower, (red and black) left motor wires, and the left wheel encoder. 
 * Through the right oval, pull through the right bumper sensor, right line follower, (red and black) right motor wires, and the right wheel encoder. 
 5. Snap the top chassis onto the current assembly by snapping the chassis onto the side struts but make sure that the holes on the chassis boards line up.
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/3/7/Redbot_Kit_Reshoot-03.jpg)
+(retrieved from https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis)
 6. You are now complete with the chassis assembly. 
 
 Now that the chassis is assembled, set the wiring components from the information that follows.
@@ -96,3 +104,8 @@ As described in the section above, the test of the assembly was to see whether o
 # Discussion
 Even though building the robot mainly depends on instruction provided by sparkfun.com site, only assembling the motors and wheels are followed. Installing an Arduino and running the robot are followed up the lab note. This is done by placing a mini breadboard on the robot and place the TB6612 h-bridge on the board, then install the Arduino on the chassis, and finish up by wiring.
 After building, we test the robot if the wheels can spin in the same direction by downloading the code in Arduino. However, we failed as the first time testing that the wheels did not spin. This was because we missed wiring a hot and a ground wire from the components to the source. After adding wiring, we succeed getting the wheels spin, and retrieve the expected results.
+# Reference
+https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/2-motors-and-wheels
+https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/3-line-follower
+https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/5-chassis
+https://learn.sparkfun.com/tutorials/assembly-guide-for-redbot-with-shadow-chassis/9-batteries
