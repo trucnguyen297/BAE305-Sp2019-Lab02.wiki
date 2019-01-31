@@ -2,6 +2,7 @@
 
 # By: Kayla Danicki & Truc Nguyen
 # Summary
+The goal of this lab is to learn and practice soldering techniques, assembling a robot, and how to install Arduino. Soldering is used to put together and glue circuit components permanently together by using hot components, supplies that contain lead, and liquid metal. After practicing soldering some resistors and electrical wires into a protoboards, we learned how to build a robot following steps by steps of assembling a robot provided by Sparkfun.com site. The robot then is run by installing Arduino on Robot Chassis. The outcome is expected that all robot chassis's wheels spin in the same direction.
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
