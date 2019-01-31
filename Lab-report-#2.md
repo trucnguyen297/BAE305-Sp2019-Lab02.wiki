@@ -90,4 +90,5 @@ After completion of the assembly described above, the assembly was checked and o
 # Test Results
 As described in the section above, the test of the assembly was to see whether or not the wheels would spin and spin in the same direction. If this happened, then the test was a success. If this did not happen, the test was a failure. In our case, once programmed, the assembly proved to be a success. 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+Even though building the robot mainly depends on instruction provided by sparkfun.com site, only assembling the motors and wheels are followed. Installing an Arduino and running the robot are followed up the lab note. This is done by placing a mini breadboard on the robot and place the TB6612 h-bridge on the board, then install the Arduino on the chassis, and finish up by wiring.
+After building, we test the robot if the wheels can spin in the same direction by downloading the code in Arduino. However, we failed as the first time testing that the wheels did not spin. This was because we missed wiring a hot and a ground wire from the components to the source. After adding wiring, we succeed getting the wheels spin, and retrieve the expected results.
