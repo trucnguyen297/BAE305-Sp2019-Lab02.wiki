@@ -1,7 +1,7 @@
 Welcome to the BAE305-Spring2019-Lab01 wiki!
-# Lab 1 - Well-Equipped
+# Lab  - 
 
-# By: Joe Dvorak
+# By: Kayla Danicki and Truc Nguyen
 # Summary
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
